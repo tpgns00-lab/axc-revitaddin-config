@@ -1,9 +1,9 @@
 {
     "expiresUtc":  "2027-03-31T23:59:59Z",
     "minVersion":  null,
-    "latestVersion":  "1.14.1",
-    "downloadUrl":  "https://github.com/tpgns00-lab/axc-revitaddin-config/releases/download/v1.14.1/AXC_RevitAddin.dll",
-    "message":  "시트 · 뷰 관리 고침 — 키워드 · 유형 체크로 목록에서 빠진 시트 · 뷰는 체크가 풀리고, [새로 고침]은 목록을 다시 불러와 체크와 미리보기를 지웁니다(키워드는 그대로). [현재 뷰만]의 대상이 키워드에 가려져 있으면 키워드를 지울지 묻습니다. AI 코드 실행 도구는 1.9.0 이상 설치 파일을 한 번 실행해야 쓸 수 있습니다.",
+    "latestVersion":  "1.14.2",
+    "downloadUrl":  "https://github.com/tpgns00-lab/axc-revitaddin-config/releases/download/v1.14.2/AXC_RevitAddin.dll",
+    "message":  "수정·기능 요청(요청 패널) 추가 — 고칠 점이나 바라는 기능을 글 · 그림으로 개발자에게 바로 보냅니다. 시트 · 뷰 관리는 뷰 이름 문자 바꾸기 · 지우기, 바닥태그는 기본값 2㎡ · 1m · 엇갈림 배치 · 결과 행 클릭 이동을 더했고, 리본 아이콘 선을 얇게 바꿨습니다. AI 코드 실행 도구는 1.9.0 이상 설치 파일을 한 번 실행해야 쓸 수 있습니다.",
     "allowedUsers":  [
                          "E06EB8E1C1B0E5C3",
                          "DFA906910EEAC59E",
