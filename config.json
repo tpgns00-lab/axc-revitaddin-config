@@ -1,9 +1,9 @@
 {
     "expiresUtc":  "2027-03-31T23:59:59Z",
     "minVersion":  null,
-    "latestVersion":  "1.14.3",
-    "downloadUrl":  "https://github.com/tpgns00-lab/axc-revitaddin-config/releases/download/v1.14.3/AXC_RevitAddin.dll",
-    "message":  "웹 뷰어 — 지형 · 도로가 상자로 바뀌던 문제를 고쳤습니다(내보내기 창 '단순화 제외' 카테고리, 기본 지형 솔리드 · 구획 · 지형). 웹 뷰어 예약 내보내기는 없어졌고 '웹 뷰어' 버튼은 바로 내보내기 하나입니다. AI 코드 실행 도구는 1.9.0 이상 설치 파일을 한 번 실행해야 쓸 수 있습니다.",
+    "latestVersion":  "1.15.0",
+    "downloadUrl":  "https://github.com/tpgns00-lab/axc-revitaddin-config/releases/download/v1.15.0/AXC_RevitAddin.dll",
+    "message":  "웹 뷰어 — 내보내기 창 '비밀번호 · 만료'로 HTML 을 비밀번호로 잠그고 만료일을 정할 수 있습니다. 부재 결합 — 문·창이 있는 벽과 옆에 붙은 마감 벽을 결합해 개구부를 함께 뚫는 '문·창 개구부 결합' 칸을 더했습니다. AI 코드 실행 도구는 1.9.0 이상 설치 파일을 한 번 실행해야 쓸 수 있습니다.",
     "allowedUsers":  [
                          "E06EB8E1C1B0E5C3",
                          "DFA906910EEAC59E",
