@@ -1,9 +1,9 @@
 {
     "expiresUtc":  "2027-03-31T23:59:59Z",
     "minVersion":  null,
-    "latestVersion":  "1.15.0",
-    "downloadUrl":  "https://github.com/tpgns00-lab/axc-revitaddin-config/releases/download/v1.15.0/AXC_RevitAddin.dll",
-    "message":  "웹 뷰어 — 내보내기 창 '비밀번호 · 만료'로 HTML 을 비밀번호로 잠그고 만료일을 정할 수 있습니다. 부재 결합 — 문·창이 있는 벽과 옆에 붙은 마감 벽을 결합해 개구부를 함께 뚫는 '문·창 개구부 결합' 칸을 더했습니다. AI 코드 실행 도구는 1.9.0 이상 설치 파일을 한 번 실행해야 쓸 수 있습니다.",
+    "latestVersion":  "1.16.0",
+    "downloadUrl":  "https://github.com/tpgns00-lab/axc-revitaddin-config/releases/download/v1.16.0/AXC_RevitAddin.dll",
+    "message":  "모델 도구 — '유형 이름'(유형 이름을 규칙대로 한꺼번에 바꾸기 · 미사용 유형 삭제)과 'CAD 정리'(같은 뷰의 중복 · 구버전 CAD 배치 정리 · 링크 다시 로드 · 교체 · 제거) 버튼을 더했습니다. AI 코드 실행 도구는 1.9.0 이상 설치 파일을 한 번 실행해야 쓸 수 있습니다.",
     "allowedUsers":  [
                          "E06EB8E1C1B0E5C3",
                          "DFA906910EEAC59E",
